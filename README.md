@@ -1,6 +1,6 @@
 #python practice programs 
 ##about
-this is my repository contains my pyhton learning programs 
+this is my repository contains my python learning programs 
 #language
 python
 ##goal
